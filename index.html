@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-color:whitesmoke;
+    }
+    .top {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: end;
+      margin: 20px;
+      justify-content: space-around;
+      
+    }
+    .top img {
+      width: 20px;
+      height: 20px;
+    }
+    .unlock img {
+      width: 10px;
+    }
+    .unlock {
+      flex-direction: column;
+      background-color: rgb(206, 251, 251);
+      border-radius: 10px;
+      padding-bottom: 5px;
+    }
+    .upgrade {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+    }
+    .upgrade button{background-color: red;
+    border-radius: 17px;
+    border: none;
+    margin-left: 400px;
+}
+.upgrade button:hover{background-color: black;}
+    .card img {
+      width: 100px;
+    }
+    .card {
+      background-color: white;
+      width: 300px;
+      padding-top: 30px;
+      padding-bottom: 20px;
+     
+    }
+    .card h3{
+        padding-left: 20px;
+    }
+    .filter img {
+      width: 10px;
+    }
+    .box {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      
+    }
+    .box2 {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .box p {
+      padding-left: 10px;
+    }
+    .box2 p {
+      padding-left: 10px;
+    }
+    .maga img {
+      width: 300px;
+      margin-top: 30px;
+      }
+      .intermediate{color: yellow;
+    border-color: yellow;
+margin-left:15px ;}
+    .junior{color: green;
+    border-color: green;
+margin-left: 15px;}
+    .filter{display: flex;
+    justify-content: space-around;
+margin-top: 20px;
+}
+.upgrade h3{margin-right: 20px;}
+.top p:hover{color:aqua}
+
+
+
+@media (max-width: 600px) {
+  .top {
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px;
+  }
+  .filter {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  .box, .box2 {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .maga img {
+    width: 100vw;
+    max-width: 250px;
+  }
+  .card {
+    width: 95vw;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .upgrade {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .upgrade button {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%;
+  }
+}
+  </style>
+  <body>
+    <div class="container">
+      <div class="top">
+        <p>EXPLORE</p>
+        <p>FOR COMPANIES</p>
+        <p>UNLOCK</p>
+        <img src="bell.png" />
+        <img src="shopping-bag.png" />
+        <img src="thought-bubble.png" />
+      </div>
+      <div class="unlock">
+        <div class="upgrade">
+          <h3 >Unlock full access</h3>
+          <button>Upgrade Now</button>
+        </div>
+        <div class="first">
+          <span><img src="check.png" />All-powered solution reviews</span>
+          <span><img src="check.png" />Professional Figma desighn files</span>
+        </div>
+        <div class="second">
+          <span
+            ><img src="check.png" />50+ portfolio-ready premium projects</span
+          >
+          <span><img src="check.png" />And more</span>
+        </div>
+      </div>
+      <div class="filter">
+       <div class="ali"> <input type="search" src="search (1).png" /></div>
+       <div class="zaga"> <button><img src="filter (1).png" />Filter</button>
+      
+      <button>Newest to oldest</button>
+      </div>
+      </div>
+      <div class="box">
+        <div class="maga">
+          <img src="image-1.png" />
+          <div class="card">
+            <h3>Weather App</h3>
+            <button class="intermediate">INTERMEDIATE</button>
+            <p>
+              Build a responsive weather app with<br />
+              search functionality,unit conversion,<br />
+              and deteiled forecasts using the open-<br />
+              Meteo API
+            </p>
+          </div>
+        </div>
+        <div class="maga">
+          <img src="image-2.png" />
+          <div class="card">
+            <h3>Recipe finder website</h3>
+            <button class="intermediate">INTERMEDIATE</button>
+            <p>
+             Build a responsive recipe finder with<br />
+            search,filtering,and dynamic content<br />
+            Practice working with JSOn data<br />
+            Complex layots,and interactive<br />
+            JavaScript features
+            </p>
+          </div>
+        </div>
+        <div class="maga">
+          <img src="image-3.png" />
+          <div class="card">
+            <h3>Mood tracking app</h3>
+            <button class="intermediate">INTERMEDIATE</button>
+            <p>
+              Building this app will be a fun way to<br />
+            test a range of your skills.From<br />
+            working with JSon data to logging and<br />
+            charting mood entries,there's a lot to<br />
+            get stuck into!
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="box2">
+      <div class="maga">
+          <img src="image-4.png" />
+          <div class="card">
+            <h3>Browser extension manager UI</h3>
+            <button class="junior">JUNIOR</button>
+            <p>
+              Build a responsive weather app with<br />
+              search functionality,unit conversion,<br />
+              and deteiled forecasts using the open-<br />
+              Meteo API
+            </p>
+          </div>
+        </div>
+        <div class="maga">
+          <img src="image-5.png" />
+          <div class="card">
+            <h3>Personal blog</h3>
+            <button class="intermediate">INTERMEDIATE</button>
+            <p>
+              Build a responsive weather app with<br />
+              search functionality,unit conversion,<br />
+              and deteiled forecasts using the open-<br />
+              Meteo API
+            </p>
+          </div>
+        </div>
+        <div class="maga">
+          <img src="image-6.png" />
+          <div class="card">
+            <h3>Character counter</h3>
+            <button class="junior">JUNIOR</button>
+            <p>
+              Build a responsive weather app with<br />
+              search functionality,unit conversion,<br />
+              and deteiled forecasts using the open-<br />
+              Meteo API
+            </p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
